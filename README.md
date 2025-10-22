@@ -251,13 +251,6 @@
 - Data encryption
 - Audit trails
 
-## 🔗 API Endpoints
-
-- **API Gateway**: https://api.forhopp.com
-- **Swagger UI**: https://api.forhopp.com/swagger-ui.html
-- **GraphQL**: https://api.forhopp.com/graphql
-- **Developer Portal**: https://developers.forhopp.com
-
 ## 📦 Microservices Communication
 
 ### Inter-Service Communication
